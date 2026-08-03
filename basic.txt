@@ -1,0 +1,10 @@
+PS C:\Users\User\Desktop\Kelas 11\Mahir-terminal> whoami
+mfarshar\user
+PS C:\Users\User\Desktop\Kelas 11\Mahir-terminal> pwd 
+
+Path
+----
+C:\Users\User\Desktop\Kelas 11\Mahir-terminal
+
+
+PS C:\Users\User\Desktop\Kelas 11\Mahir-terminal>
